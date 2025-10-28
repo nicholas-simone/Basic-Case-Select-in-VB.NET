@@ -1,0 +1,11 @@
+C:\Users\nsimo\source\repos\wk8selectCaseAct_NCS\bin\Debug\wk8selectCaseAct_NCS.exe.config
+C:\Users\nsimo\source\repos\wk8selectCaseAct_NCS\bin\Debug\wk8selectCaseAct_NCS.exe
+C:\Users\nsimo\source\repos\wk8selectCaseAct_NCS\bin\Debug\wk8selectCaseAct_NCS.pdb
+C:\Users\nsimo\source\repos\wk8selectCaseAct_NCS\bin\Debug\wk8selectCaseAct_NCS.xml
+C:\Users\nsimo\source\repos\wk8selectCaseAct_NCS\obj\Debug\wk8selectCaseAct_NCS.vbproj.AssemblyReference.cache
+C:\Users\nsimo\source\repos\wk8selectCaseAct_NCS\obj\Debug\wk8selectCaseAct_NCS.Resources.resources
+C:\Users\nsimo\source\repos\wk8selectCaseAct_NCS\obj\Debug\wk8selectCaseAct_NCS.vbproj.GenerateResource.cache
+C:\Users\nsimo\source\repos\wk8selectCaseAct_NCS\obj\Debug\wk8selectCaseAct_NCS.vbproj.CoreCompileInputs.cache
+C:\Users\nsimo\source\repos\wk8selectCaseAct_NCS\obj\Debug\wk8selectCaseAct_NCS.exe
+C:\Users\nsimo\source\repos\wk8selectCaseAct_NCS\obj\Debug\wk8selectCaseAct_NCS.xml
+C:\Users\nsimo\source\repos\wk8selectCaseAct_NCS\obj\Debug\wk8selectCaseAct_NCS.pdb
